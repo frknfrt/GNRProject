@@ -1,0 +1,3 @@
+com\gnr\api\config\CorsConfig.class
+com\gnr\api\Controller\TestController.class
+com\gnr\api\GnrApiApplication.class
